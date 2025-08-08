@@ -1,0 +1,277 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ToysForTots - Fun & Safe Toys</title>
+  <style>
+    /* Reset & base */
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #e3f2fd;
+      margin: 0;
+      padding: 0;
+      color: #333;
+    }
+
+    /* Banner */
+    header {
+      background: #1976d2;
+      color: white;
+      padding: 20px 0;
+      text-align: center;
+      font-size: 2.5rem;
+      font-weight: 700;
+      letter-spacing: 2px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+      user-select: none;
+    }
+
+    /* Navigation bar */
+    nav {
+      background: #2196f3;
+      display: flex;
+      justify-content: center;
+      padding: 10px 0;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    nav ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      gap: 30px;
+    }
+
+    nav ul li {
+      position: relative;
+    }
+
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-weight: 600;
+      padding: 8px 12px;
+      display: block;
+      border-radius: 4px;
+      transition: background 0.3s;
+      cursor: pointer;
+    }
+
+    nav ul li a:hover {
+      background: #1565c0;
+    }
+
+    /* Dropdown menu */
+    nav ul li ul.dropdown {
+      position: absolute;
+      top: 38px;
+      left: 0;
+      background: #2196f3;
+      padding: 10px 0;
+      display: none;
+      min-width: 180px;
+      border-radius: 4px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    }
+
+    nav ul li:hover ul.dropdown {
+      display: block;
+    }
+
+    nav ul li ul.dropdown li a {
+      padding: 8px 15px;
+      font-weight: normal;
+    }
+
+    nav ul li ul.dropdown li a:hover {
+      background: #1565c0;
+    }
+
+    /* Main content */
+    main {
+      max-width: 1100px;
+      margin: 30px auto;
+      padding: 0 20px 40px;
+    }
+
+    main h2 {
+      color: #1976d2;
+      margin-bottom: 15px;
+    }
+
+    /* Toy gallery */
+    .toy-gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 20px;
+    }
+
+    .toy-card {
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      overflow: hidden;
+      transition: transform 0.2s;
+      cursor: pointer;
+    }
+
+    .toy-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+    }
+
+    .toy-card img {
+      width: 100%;
+      height: 140px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .toy-card .toy-info {
+      padding: 12px 15px;
+      font-weight: 600;
+      color: #1976d2;
+      font-size: 1.1rem;
+      text-align: center;
+    }
+
+    /* Link button */
+    .product-link {
+      display: inline-block;
+      background-color: #ffca28;
+      color: #333;
+      padding: 15px 30px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 1.2rem;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+      transition: background-color 0.3s ease;
+      cursor: pointer;
+      margin: 40px auto 0;
+    }
+
+    .product-link:hover {
+      background-color: #ffc107;
+    }
+
+    /* Responsive adjustments */
+    @media (max-width: 600px) {
+      header {
+        font-size: 1.8rem;
+      }
+      nav ul {
+        gap: 15px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>ToysForTots</header>
+
+  <nav>
+    <ul>
+      <li>
+        <a href="#">Baby Toys ▾</a>
+        <ul class="dropdown">
+          <li><a href="#rattles">Rattles</a></li>
+          <li><a href="#soft-toys">Soft Toys</a></li>
+          <li><a href="#teethers">Teethers</a></li>
+        </ul>
+      </li>
+      <li>
+        <a href="#">Toddler Games ▾</a>
+        <ul class="dropdown">
+          <li><a href="#puzzles">Puzzles</a></li>
+          <li><a href="#blocks">Building Blocks</a></li>
+          <li><a href="#learning">Learning Games</a></li>
+        </ul>
+      </li>
+      <li><a href="https://www.youtube.com/watch?v=xm3YgoEiEDc" target="_blank" rel="noopener noreferrer">Free Children’s toys</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section id="rattles">
+      <h2>Baby Rattles</h2>
+      <div class="toy-gallery">
+        <div class="toy-card">
+          <img src="https://images.unsplash.com/photo-1572501570417-206e49ed6f56?auto=format&fit=crop&w=400&q=80" alt="Colorful baby rattle" />
+          <div class="toy-info">Colorful Baby Rattle</div>
+        </div>
+        <div class="toy-card">
+          <img src="https://images.unsplash.com/photo-1590080877777-0d6d2086de19?auto=format&fit=crop&w=400&q=80" alt="Soft plush rattle" />
+          <div class="toy-info">Soft Plush Rattle</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="soft-toys" style="margin-top: 40px;">
+      <h2>Soft Toys</h2>
+      <div class="toy-gallery">
+        <div class="toy-card">
+          <img src="https://images.unsplash.com/photo-1516627143971-1d2b7b19db11?auto=format&fit=crop&w=400&q=80" alt="Cute teddy bear" />
+          <div class="toy-info">Cute Teddy Bear</div>
+        </div>
+        <div class="toy-card">
+          <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=400&q=80" alt="Soft bunny toy" />
+          <div class="toy-info">Soft Bunny Toy</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="teethers" style="margin-top: 40px;">
+      <h2>Teethers</h2>
+      <div class="toy-gallery">
+        <div class="toy-card">
+          <img src="https://images.unsplash.com/photo-1578894389874-bb8ce7e7d7a6?auto=format&fit=crop&w=400&q=80" alt="Silicone teether" />
+          <div class="toy-info">Silicone Teether</div>
+        </div>
+        <div class="toy-card">
+          <img src="https://images.unsplash.com/photo-1605106706830-8ef0ef59c1ac?auto=format&fit=crop&w=400&q=80" alt="Natural wood teether" />
+          <div class="toy-info">Natural Wood Teether</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="puzzles" style="margin-top: 40px;">
+      <h2>Toddler Puzzles</h2>
+      <div class="toy-gallery">
+        <div class="toy-card">
+          <img src="https://images.unsplash.com/photo-1587814594810-c2cae4f165b4?auto=format&fit=crop&w=400&q=80" alt="Wooden puzzle" />
+          <div class="toy-info">Wooden Puzzle</div>
+        </div>
+        <div class="toy-card">
+          <img src="https://images.unsplash.com/photo-1520118738264-19cd4e4f7a8f?auto=format&fit=crop&w=400&q=80" alt="Animal puzzle" />
+          <div class="toy-info">Animal Puzzle</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="blocks" style="margin-top: 40px;">
+      <h2>Building Blocks</h2>
+      <div class="toy-gallery">
+        <div class="toy-card">
+          <img src="https://images.unsplash.com/photo-1590080877476-62a8b2e449f2?auto=format&fit=crop&w=400&q=80" alt="Colorful blocks" />
+          <div class="toy-info">Colorful Blocks</div>
+        </div>
+        <div class="toy-card">
+          <img src="https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&fit=crop&w=400&q=80" alt="Wooden building blocks" />
+          <div class="toy-info">Wooden Blocks</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="learning" style="margin-top: 40px;">
+      <h2>Learning Games</h2>
+      <div class="toy-gallery">
+        <div class="toy
